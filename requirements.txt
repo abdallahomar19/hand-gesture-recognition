@@ -1,0 +1,7 @@
+streamlit
+numpy
+pillow
+mediapipe==0.10.14
+opencv-python-headless
+scikit-learn==1.6.1
+joblib
