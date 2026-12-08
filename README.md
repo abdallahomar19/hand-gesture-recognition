@@ -3,7 +3,7 @@
 A Computer Vision and Machine Learning web application that detects hand landmarks using **MediaPipe Hands** and classifies static hand gestures (`thumbs_up`, `open_palm`, `close_palm`, `peace`).
 
 ## Live Demo
-- Deployed App: [Add your Streamlit Cloud URL here after deployment]
+- Deployed App: https://abdallah-hand-gesture.streamlit.app
 
 ## Dataset
 - **Hand Gesture Landmark Coordinates Dataset** (`hand-gestures.csv`)
